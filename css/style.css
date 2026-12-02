@@ -1,0 +1,384 @@
+
+/* =================================
+   PERSONAL PORTFOLIO WEBSITE
+   Global Design System
+================================= */
+
+/* 1. Design Variables */
+
+:root {
+    --primary: #14213D;
+    --accent: #0F766E;
+    --background: #F7F8FA;
+    --surface: #FFFFFF;
+    --text: #475569;
+    --heading: #14213D;
+    --border: #E2E8F0;
+
+    --font-main: Arial, Helvetica, sans-serif;
+
+    --container-width: 1120px;
+    --section-spacing: 80px;
+}
+
+/* 2. Global Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* 3. Reusable Layout */
+
+.container {
+    width: min(90%, var(--container-width));
+    margin-inline: auto;
+}
+
+section {
+    padding-block: var(--section-spacing);
+}
+
+.section-title {
+    color: var(--heading);
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+
+.section-description {
+    max-width: 650px;
+    margin-bottom: 32px;
+}
+
+/* 4. Navigation */
+
+.site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--text);
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--accent);
+}
+
+/* 5. Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: var(--surface);
+}
+
+.btn-primary:hover {
+    opacity: 0.88;
+}
+
+.btn-outline {
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+/* 6. Hero Section */
+
+.hero {
+    padding-block: 110px;
+}
+
+.hero-content {
+    max-width: 760px;
+}
+
+.hero-tag {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    color: var(--heading);
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    line-height: 1.15;
+    margin-block: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    margin-bottom: 28px;
+}
+
+/* 7. Cards */
+
+.card-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.card h3 {
+    color: var(--heading);
+    margin-bottom: 10px;
+}
+
+/* 8. Footer */
+
+.site-footer {
+    background: var(--primary);
+    color: var(--surface);
+    padding-block: 32px;
+    text-align: center;
+}
+
+/* 9. Responsive Layout */
+
+@media (max-width: 768px) {
+
+    :root {
+        --section-spacing: 55px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding-block: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .hero {
+        padding-block: 75px;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+}
+
+
+/* =================================
+   ADDITIONAL PAGE STYLES
+================================= */
+
+/* Page Introduction */
+
+.page-hero {
+    padding-block: 75px;
+    background: var(--surface);
+}
+
+.page-title {
+    color: var(--heading);
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.2;
+    margin-block: 16px;
+}
+
+/* Alternate Sections */
+
+.alternate-section {
+    background: #EEF2F6;
+}
+
+/* Project Cards */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-type {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-block: 18px;
+}
+
+.project-tags span {
+    background: #E6F3F1;
+    color: var(--accent);
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.project-status {
+    color: var(--accent);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+.text-link {
+    color: var(--accent);
+    font-weight: 700;
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+}
+
+.portfolio-link {
+    margin-top: 30px;
+}
+
+/* Contact Form */
+
+.contact-form {
+    max-width: 650px;
+    display: grid;
+    gap: 20px;
+}
+
+.form-group {
+    display: grid;
+    gap: 8px;
+}
+
+.form-group label {
+    color: var(--heading);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+#form-feedback {
+    font-weight: 600;
+}
+
+/* Social Links */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.social-links a {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* Mobile Improvements */
+
+@media (max-width: 768px) {
+
+    .page-hero {
+        padding-block: 55px;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .social-links {
+        gap: 16px;
+    }
+}
