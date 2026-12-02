@@ -10,10 +10,13 @@ FEATURES
 - Home page with personal introduction, selected work and areas of practice.
 - Projects page featuring web/software projects and a design gallery.
 - Six original local SVG gallery visuals marked as placeholders for future work.
+- Local portrait image used on the Home and Projects covers.
 - Client-side portfolio filters for project and design categories.
 - About page with education, experience, skills, services and mentorship details.
 - Accessible contact form validation with clear feedback. The form does not send
   or store messages; a backend or form service must be connected for submissions.
+- Persistent light/dark theme toggle on every page, following the system theme
+  unless a visitor selects a preference.
 - Responsive layouts, keyboard-visible focus states and reduced-motion support.
 
 TECHNOLOGIES
@@ -21,7 +24,7 @@ TECHNOLOGIES
 - Semantic HTML5
 - CSS3 (responsive layout and design system)
 - Vanilla JavaScript
-- Locally stored SVG visual assets
+- Locally stored SVG placeholder visuals and JPEG portrait image
 
 RUN LOCALLY
 -----------

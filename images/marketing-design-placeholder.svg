@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
-  <rect width="720" height="540" fill="#E9D9CA"/>
-  <rect x="67" y="42" width="586" height="456" fill="#B96749"/>
-  <circle cx="511" cy="264" r="115" fill="#D6A27D"/>
-  <circle cx="511" cy="264" r="78" fill="#E8B78E"/>
-  <path d="M442 302L502 191L574 301H442Z" fill="#53695B"/>
-  <path d="M428 302H586" stroke="#F5F1E8" stroke-width="3"/>
-  <text x="99" y="92" fill="#F5F1E8" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">SAMPLE PROMOTIONAL CONCEPT</text>
-  <text x="97" y="185" fill="#F5F1E8" font-family="Georgia,serif" font-size="47">Make room</text>
-  <text x="97" y="236" fill="#F5F1E8" font-family="Georgia,serif" font-size="47">for better.</text>
-  <path d="M101 272H327" stroke="#E8B78E" stroke-width="2"/>
-  <text x="100" y="310" fill="#F7E5D6" font-family="Arial,sans-serif" font-size="13">Good things grow with a fresh start.</text>
-  <rect x="100" y="352" width="129" height="39" fill="#263A31"/>
-  <text x="121" y="377" fill="#F5F1E8" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">FIND OUT MORE</text>
-  <text x="100" y="459" fill="#F7E5D6" font-family="Arial,sans-serif" font-size="9" letter-spacing="2">CAMPAIGN / VISUAL PLACEHOLDER</text>
+  <rect width="720" height="540" fill="#F7F8FA"/>
+  <rect x="67" y="42" width="586" height="456" fill="#0F766E"/>
+  <circle cx="511" cy="264" r="115" fill="#0F766E"/>
+  <circle cx="511" cy="264" r="78" fill="#0F766E"/>
+  <path d="M442 302L502 191L574 301H442Z" fill="#14213D"/>
+  <path d="M428 302H586" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="99" y="92" fill="#FFFFFF" font-family="Avenir Next,Avenir,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">SAMPLE PROMOTIONAL CONCEPT</text>
+  <text x="97" y="185" fill="#FFFFFF" font-family="Georgia,serif" font-size="47">Make room</text>
+  <text x="97" y="236" fill="#FFFFFF" font-family="Georgia,serif" font-size="47">for better.</text>
+  <path d="M101 272H327" stroke="#0F766E" stroke-width="2"/>
+  <text x="100" y="310" fill="#FFFFFF" font-family="Avenir Next,Avenir,Helvetica,Arial,sans-serif" font-size="13">Good things grow with a fresh start.</text>
+  <rect x="100" y="352" width="129" height="39" fill="#14213D"/>
+  <text x="121" y="377" fill="#FFFFFF" font-family="Avenir Next,Avenir,Helvetica,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">FIND OUT MORE</text>
+  <text x="100" y="459" fill="#FFFFFF" font-family="Avenir Next,Avenir,Helvetica,Arial,sans-serif" font-size="9" letter-spacing="2">CAMPAIGN / VISUAL PLACEHOLDER</text>
 </svg>
