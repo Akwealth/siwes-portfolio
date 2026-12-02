@@ -1,131 +1,114 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Professional portfolio showcasing software engineering, technology projects, creative design and digital services.">
-
-    <title>Home | Personal Portfolio</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Akanimo Essien combines design thinking and technology to build thoughtful digital experiences, websites and creative solutions.">
+    <meta name="theme-color" content="#f5f4f0">
+    <title>Akanimo Essien | Design Expert + Tech Enthusiast</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-    <!-- Website Navigation -->
     <header class="site-header">
-        <nav class="navbar container">
-
-            <a href="index.html" class="logo">
-                YOUR NAME.
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="Akanimo Essien, home">
+                <span class="logo-name">Akanimo Essien</span>
+                <span class="logo-tagline">Design Expert + Tech Enthusiast</span>
             </a>
-
-           <ul class="nav-links">
-    <li><a href="index.html" class="active">Home</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="about.html#contact">Contact</a></li>
-</ul>
-
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a class="nav-contact" href="about.html#contact">Let's connect <span aria-hidden="true">↗</span></a></li>
+            </ul>
         </nav>
     </header>
 
-    <!-- Main Content -->
     <main>
-
-        <!-- Hero Section -->
-        <section class="hero">
-            <div class="container hero-content">
-
-                <span class="hero-tag">
-                    Software Engineering & Digital Design
-                </span>
-
-                <h1>
-                    Building digital experiences through
-                    technology and creativity.
-                </h1>
-
-                <p>
-                    Welcome to my professional portfolio.
-                    Explore my software engineering projects,
-                    creative works, technical skills and
-                    professional services.
-                </p>
-
-                <a href="projects.html" class="btn btn-primary">
-                    Explore My Projects
-                </a>
-
-                <a href="about.html" class="btn btn-outline">
-                    Get In Touch
-                </a>
-
-            </div>
-        </section>
-
-        <!-- Featured Projects -->
-        <section>
-            <div class="container">
-
-                <h2 class="section-title">
-                    Featured Projects
-                </h2>
-
-                <p class="section-description">
-                    A selection of my technical and creative work.
-                </p>
-
-                <div class="card-grid">
-
-                    <article class="card">
-                        <h3>Software Development</h3>
-                        <p>
-                            Explore selected software engineering
-                            and web development projects.
-                        </p>
-                    </article>
-
-                    <article class="card">
-                        <h3>Creative Design</h3>
-                        <p>
-                            Explore UI/UX, branding and graphic
-                            design projects.
-                        </p>
-                    </article>
-
-                    <article class="card">
-                        <h3>Digital Services</h3>
-                        <p>
-                            Discover professional technology
-                            and creative services.
-                        </p>
-                    </article>
-
+        <section class="hero home-hero">
+            <div class="container hero-layout">
+                <div class="hero-content">
+                    <span class="eyebrow"><span class="status-dot"></span> Creative thinking, built for the digital world</span>
+                    <h1>Akanimo Essien<span class="hero-period">.</span></h1>
+                    <p class="hero-role">Design Expert <span>+</span> Tech Enthusiast</p>
+                    <p class="hero-intro">I combine creative design thinking with technology to build meaningful digital experiences, develop practical solutions and help brands communicate effectively.</p>
+                    <div class="hero-actions">
+                        <a href="projects.html" class="btn btn-primary">Explore My Work <span aria-hidden="true">↗</span></a>
+                        <a href="about.html#contact" class="btn btn-text">Let's Connect <span aria-hidden="true">→</span></a>
+                    </div>
+                    <p class="hero-note">Software Engineering student at Miva Open University</p>
                 </div>
-
+                <div class="hero-art">
+                    <img src="images/creative-tech-hero.svg" alt="Abstract composition of interface panels, a creative pencil and connected technology shapes" width="640" height="600">
+                    <span class="art-caption">Ideas into experiences&nbsp; / &nbsp;01</span>
+                </div>
             </div>
         </section>
 
+        <section class="section-block" aria-labelledby="selected-work-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">A mix of code & creativity</span>
+                        <h2 class="section-title" id="selected-work-title">Selected work</h2>
+                    </div>
+                    <a class="text-link" href="projects.html">See all projects <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="featured-grid">
+                    <article class="feature-card feature-dark">
+                        <div class="feature-topline"><span>01 / WEB DEVELOPMENT</span><span class="feature-index">↗</span></div>
+                        <div class="mini-browser" aria-hidden="true">
+                            <div class="browser-bar"><i></i><i></i><i></i><span>quickbite</span></div>
+                            <div class="browser-content"><span class="mini-label">GOOD FOOD, GOOD MOOD</span><strong>Find your next<br>favourite bite.</strong><div class="mini-food"><b>Q</b><b>B</b><b>!</b></div></div>
+                        </div>
+                        <div class="feature-copy"><h3>QuickBite</h3><p>A food ordering website built with HTML, CSS and JavaScript.</p><span class="status-label status-complete">Completed project</span></div>
+                    </article>
+                    <article class="feature-card feature-paper">
+                        <div class="feature-topline"><span>02 / SOFTWARE ENGINEERING</span><span class="feature-index">↗</span></div>
+                        <div class="clinic-visual" aria-hidden="true"><div class="clinic-cross">+</div><div class="clinic-window"><span>CARE / 01</span><b>Appointments<br>made clearer.</b><div class="clinic-line"></div><small>PATIENT MANAGEMENT</small></div></div>
+                        <div class="feature-copy"><h3>Smart Clinic System</h3><p>Appointment and patient management desktop application in C++ and Qt.</p><span class="status-label status-progress">In development</span></div>
+                    </article>
+                    <a href="projects.html#design-portfolio" class="feature-card feature-design">
+                        <div class="feature-topline"><span>03 / VISUAL DESIGN</span><span class="feature-index">↗</span></div>
+                        <img class="feature-design-image" src="images/brand-identity-placeholder.svg" alt="Sample brand identity visual placeholder" loading="lazy" width="600" height="420">
+                        <div class="feature-copy"><h3>Design & identity</h3><p>Branding, visual communication and digital interface concepts.</p><span class="status-label">Explore the design gallery</span></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block section-tint" aria-labelledby="what-i-do-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div><span class="eyebrow">Where design meets technology</span><h2 class="section-title" id="what-i-do-title">What I do</h2></div>
+                    <p class="heading-aside">Curiosity across disciplines helps me see a project from more than one perspective.</p>
+                </div>
+                <div class="expertise-grid">
+                    <article class="expertise-item"><span class="expertise-number">01</span><h3>Software Development</h3><p>Learning to turn ideas into practical software through thoughtful problem-solving and code.</p></article>
+                    <article class="expertise-item"><span class="expertise-number">02</span><h3>Web Design & Development</h3><p>Responsive, accessible websites that make information and services easier to use.</p></article>
+                    <article class="expertise-item"><span class="expertise-number">03</span><h3>UI/UX Design</h3><p>Digital interfaces shaped around clear journeys, useful structure and visual clarity.</p></article>
+                    <article class="expertise-item"><span class="expertise-number">04</span><h3>Graphic Design & Branding</h3><p>Visual communication and identity systems that help brands express who they are.</p></article>
+                    <article class="expertise-item"><span class="expertise-number">05</span><h3>Digital Solutions</h3><p>Creative thinking across design and technology to solve everyday digital challenges.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-callout">
+            <div class="container callout-inner">
+                <div><span class="eyebrow">For people with ideas to bring to life</span><h2>Thoughtful digital work,<br>from first sketch to launch.</h2><p>Websites, design and creative support for individuals, startups and organisations.</p></div>
+                <a href="about.html#services" class="btn btn-light">Explore services <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
     </main>
 
-    <!-- Footer -->
     <footer class="site-footer">
-        <div class="container">
-            <p>
-                &copy; 2026 Personal Portfolio.
-                All rights reserved.
-            </p>
+        <div class="container footer-main">
+            <a href="index.html" class="logo footer-logo"><span class="logo-name">Akanimo Essien</span><span class="logo-tagline">Design Expert + Tech Enthusiast</span></a>
+            <p>Creative thinking. Practical technology. Better digital experiences.</p>
+            <a class="footer-contact" href="about.html#contact">Have a project in mind? <span>Let's talk ↗</span></a>
         </div>
+        <div class="container footer-bottom"><span>© 2026 Akanimo Essien</span><a href="https://github.com/Akwealth" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
     </footer>
-
     <script src="js/app.js"></script>
-
 </body>
 </html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" fill="none">
+  <rect width="720" height="540" fill="#DCE5DC"/>
+  <rect x="42" y="38" width="292" height="464" fill="#243A31"/>
+  <text x="67" y="75" fill="#E5B07D" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">CAMPAIGN / SOCIAL 01</text>
+  <circle cx="189" cy="245" r="105" fill="#B96749"/>
+  <circle cx="189" cy="245" r="69" fill="#E5B07D"/>
+  <path d="M138 275L188 190L239 275H138Z" fill="#53695B"/>
+  <text x="70" y="397" fill="#F5F1E8" font-family="Arial,sans-serif" font-size="25" font-weight="bold">MAKE SPACE</text>
+  <text x="70" y="427" fill="#F5F1E8" font-family="Arial,sans-serif" font-size="25" font-weight="bold">TO GROW.</text>
+  <text x="70" y="466" fill="#C2CEC2" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">A SAMPLE CAMPAIGN MESSAGE</text>
+  <rect x="361" y="71" width="311" height="188" fill="#F5F1E8"/>
+  <rect x="390" y="97" width="80" height="136" fill="#B96749"/>
+  <text x="491" y="133" fill="#263A31" font-family="Georgia,serif" font-size="26">A fresh</text>
+  <text x="491" y="163" fill="#263A31" font-family="Georgia,serif" font-size="26">perspective</text>
+  <text x="491" y="193" fill="#77766D" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">SOCIAL POST / 01</text>
+  <rect x="361" y="281" width="311" height="221" fill="#D6A27D"/>
+  <path d="M361 429C418 357 460 355 516 429C562 489 612 472 672 405V502H361V429Z" fill="#466151"/>
+  <text x="387" y="326" fill="#263A31" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">STORY / CAMPAIGN SERIES</text>
+  <text x="386" y="474" fill="#F5F1E8" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">DESIGN FOR THE SCROLL</text>
+</svg>

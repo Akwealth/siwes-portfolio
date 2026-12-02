@@ -1,70 +1,52 @@
-// =================================
-// PERSONAL PORTFOLIO APPLICATION
-// JavaScript Functionality
-// =================================
-
-
-// 1. PROJECT FILTERING
+"use strict";
 
 const filterButtons = document.querySelectorAll(".filter-btn");
-
 const projectCards = document.querySelectorAll(".project-card");
 
-filterButtons.forEach(button => {
-
+filterButtons.forEach((button) => {
     button.addEventListener("click", () => {
-
         const selectedFilter = button.dataset.filter;
 
-        // Update active button
-        filterButtons.forEach(btn => {
-            btn.classList.remove("active");
+        filterButtons.forEach((filterButton) => {
+            const isSelected = filterButton === button;
+            filterButton.classList.toggle("active", isSelected);
+            filterButton.setAttribute("aria-pressed", String(isSelected));
         });
 
-        button.classList.add("active");
-
-        // Filter project cards
-        projectCards.forEach(card => {
-
-            const category = card.dataset.category;
-
-            const shouldDisplay =
-                selectedFilter === "all" ||
-                category === selectedFilter;
-
-            card.hidden = !shouldDisplay;
-
+        projectCards.forEach((card) => {
+            card.hidden = selectedFilter !== "all" && card.dataset.category !== selectedFilter;
         });
-
     });
-
 });
-
-
-// =================================
-// 2. CONTACT FORM VALIDATION
-// =================================
 
 const contactForm = document.querySelector("#contact-form");
 const formFeedback = document.querySelector("#form-feedback");
 
 if (contactForm && formFeedback) {
-    contactForm.addEventListener("submit", function (event) {
+    contactForm.addEventListener("invalid", () => {
+        formFeedback.textContent = "Please complete each field with valid information.";
+        formFeedback.classList.add("error");
+    }, true);
+
+    contactForm.addEventListener("submit", (event) => {
         event.preventDefault();
 
-        // Check that all required fields are valid
         if (!contactForm.checkValidity()) {
+            formFeedback.textContent = "Please complete each field with valid information.";
+            formFeedback.classList.add("error");
             contactForm.reportValidity();
             return;
         }
 
-        // Display confirmation message
-        formFeedback.textContent =
-            "Thank you! Your message has been validated successfully.";
-
-        formFeedback.style.color = "green";
-
-        // Clear the form
+        formFeedback.textContent = "Your message is ready. This demo form does not send or store submissions yet.";
+        formFeedback.classList.remove("error");
         contactForm.reset();
+    });
+
+    contactForm.addEventListener("input", () => {
+        if (formFeedback.classList.contains("error")) {
+            formFeedback.textContent = "";
+            formFeedback.classList.remove("error");
+        }
     });
 }

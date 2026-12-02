@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="600" viewBox="0 0 640 600" fill="none">
+  <rect x="28" y="30" width="584" height="540" rx="8" fill="#E8E9E1"/>
+  <circle cx="480" cy="158" r="95" fill="#D6A27D"/>
+  <circle cx="480" cy="158" r="64" fill="#DDB99C"/>
+  <path d="M66 423C126 332 196 326 258 402C306 461 356 465 424 394C483 333 542 350 586 410V542H66V423Z" fill="#53695B"/>
+  <path d="M66 465C138 405 195 405 254 462C314 520 382 507 447 454C501 410 551 423 586 455V542H66V465Z" fill="#263A31"/>
+  <rect x="96" y="87" width="286" height="338" rx="4" fill="#FBFAF5" stroke="#D4D5CC" stroke-width="2"/>
+  <path d="M96 124H382" stroke="#D4D5CC" stroke-width="2"/>
+  <circle cx="115" cy="105" r="4" fill="#B96749"/>
+  <circle cx="130" cy="105" r="4" fill="#D8B16E"/>
+  <circle cx="145" cy="105" r="4" fill="#758B76"/>
+  <rect x="119" y="151" width="85" height="7" rx="3.5" fill="#B96749"/>
+  <rect x="119" y="175" width="194" height="19" rx="2" fill="#263A31"/>
+  <rect x="119" y="203" width="159" height="19" rx="2" fill="#263A31"/>
+  <rect x="119" y="240" width="210" height="5" rx="2.5" fill="#C5C9C0"/>
+  <rect x="119" y="254" width="186" height="5" rx="2.5" fill="#C5C9C0"/>
+  <rect x="119" y="282" width="97" height="30" rx="2" fill="#263A31"/>
+  <path d="M137 296H197" stroke="#FBFAF5" stroke-width="2"/>
+  <rect x="119" y="337" width="92" height="61" rx="3" fill="#E8E9E1"/>
+  <rect x="224" y="337" width="92" height="61" rx="3" fill="#E9D7C6"/>
+  <path d="M139 378L162 352L188 378" stroke="#53695B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="268" cy="360" r="14" fill="#B96749"/>
+  <path d="M259 360H277M268 351V369" stroke="#FBFAF5" stroke-width="2"/>
+  <path d="M432 277L510 198L547 235L469 313L422 326L432 277Z" fill="#B96749"/>
+  <path d="M510 198L528 180C534 174 544 174 550 180L565 195C571 201 571 211 565 217L547 235L510 198Z" fill="#263A31"/>
+  <path d="M422 326L432 277L469 313L422 326Z" fill="#D6A27D"/>
+  <path d="M446 454L479 420" stroke="#F5F4F0" stroke-width="2" stroke-dasharray="5 8" opacity=".8"/>
+  <circle cx="531" cy="338" r="23" fill="#F5F4F0"/>
+  <path d="M523 338H539M531 330V346" stroke="#53695B" stroke-width="2"/>
+  <text x="121" y="475" fill="#263A31" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">THOUGHTFUL BY DESIGN</text>
+</svg>

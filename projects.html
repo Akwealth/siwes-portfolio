@@ -1,203 +1,101 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Explore software engineering projects, web applications, UI/UX design and creative work.">
-
-    <title>Projects | Personal Portfolio</title>
-
+    <meta name="description" content="Explore Akanimo Essien's software engineering projects, web development work and creative design portfolio.">
+    <meta name="theme-color" content="#f5f4f0">
+    <title>Projects & Design Portfolio | Akanimo Essien</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
-
-    <!-- Navigation -->
     <header class="site-header">
-        <nav class="navbar container">
-            <a href="index.html" class="logo">YOUR NAME.</a>
-
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="index.html" class="logo" aria-label="Akanimo Essien, home"><span class="logo-name">Akanimo Essien</span><span class="logo-tagline">Design Expert + Tech Enthusiast</span></a>
             <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html" class="active">Projects</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="about.html#contact">Contact</a></li>
+                <li><a href="index.html">Home</a></li><li><a href="projects.html" class="active" aria-current="page">Projects</a></li><li><a href="about.html">About</a></li><li><a class="nav-contact" href="about.html#contact">Let's connect <span aria-hidden="true">↗</span></a></li>
             </ul>
         </nav>
     </header>
-
     <main>
-
-        <!-- Page Introduction -->
         <section class="page-hero">
-            <div class="container">
-                <span class="hero-tag">MY WORK</span>
-                <h1 class="page-title">Projects & Creative Portfolio</h1>
-                <p class="section-description">
-                    A collection of my software development,
-                    technology and creative design projects.
-                </p>
+            <div class="container page-hero-inner">
+                <span class="eyebrow">A practice of making</span>
+                <h1 class="page-title">Code, concepts<br>and <em>creative work.</em></h1>
+                <p class="page-intro">A growing collection of technology projects and visual explorations. Some design gallery visuals are placeholders, clearly marked until I add original work.</p>
+                <a href="#technology-projects" class="text-link">Browse the work <span aria-hidden="true">↓</span></a>
             </div>
         </section>
-
-        <!-- Project Showcase -->
-        <section>
+        <section class="section-block filter-section" aria-label="Portfolio">
             <div class="container">
-
-                <h2 class="section-title">Technology Projects</h2>
-<div class="project-filters">
-    <button class="filter-btn active" data-filter="all">
-        All Projects
-    </button>
-
-    <button class="filter-btn" data-filter="web">
-        Web Development
-    </button>
-
-    <button class="filter-btn" data-filter="software">
-        Software Engineering
-    </button>
-</div>
-                <p class="section-description">
-                    Selected projects demonstrating my learning,
-                    technical skills and software development experience.
-                </p>
-
-                <div class="card-grid">
-
-                    <article class="card project-card"
-                             data-category="web">
-                        <span class="project-type">Web Development</span>
-                        <h3>QuickBite</h3>
-                        <p>
-                            A food ordering website developed as part
-                            of my practical software development training.
-                            The project demonstrates front-end web
-                            development using HTML, CSS and JavaScript.
-                        </p>
-                        <div class="project-tags">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <a href="https://github.com/Akwealth/QuickBite"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="text-link">
-                            View GitHub Repository →
-                        </a>
-                    </article>
-
-                    <article class="card project-card"
-                             data-category="software">
-                        <span class="project-type">Software Engineering</span>
-                        <h3>Smart Clinic Appointment & Patient Management System</h3>
-                        <p>
-                            A desktop application project focused on
-                            patient records, appointment scheduling,
-                            waiting-list management and clinic operations.
-                            Developed using C++ and Qt.
-                        </p>
-                        <div class="project-tags">
-                            <span>C++</span>
-                            <span>Qt 6</span>
-                            <span>CSV Storage</span>
-                        </div>
-                        <span class="project-status">
-                            Development Project
-                        </span>
-                    </article>
-
-                    <article class="card project-card"
-                             data-category="web">
-                        <span class="project-type">Current SIWES Project</span>
-                        <h3>Personal Portfolio Platform</h3>
-                        <p>
-                            A responsive multi-page portfolio application
-                            showcasing professional experience, technical
-                            projects, creative works and digital services.
-                        </p>
-                        <div class="project-tags">
-                            <span>HTML5</span>
-                            <span>CSS3</span>
-                            <span>JavaScript</span>
-                        </div>
-                        <span class="project-status">
-                            In Progress
-                        </span>
-                    </article>
-
+                <div class="project-filters" role="group" aria-label="Filter portfolio items">
+                    <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+                    <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web Development</button>
+                    <button class="filter-btn" type="button" data-filter="software" aria-pressed="false">Software Engineering</button>
+                    <button class="filter-btn" type="button" data-filter="brand" aria-pressed="false">Brand Identity</button>
+                    <button class="filter-btn" type="button" data-filter="social" aria-pressed="false">Social Media Design</button>
+                    <button class="filter-btn" type="button" data-filter="uiux" aria-pressed="false">UI/UX Design</button>
+                    <button class="filter-btn" type="button" data-filter="graphic" aria-pressed="false">Graphic Design</button>
                 </div>
 
-            </div>
-        </section>
-
-        <!-- Design Portfolio -->
-        <section class="alternate-section">
-            <div class="container">
-
-                <h2 class="section-title">Design Portfolio</h2>
-
-                <p class="section-description">
-                    Selected creative disciplines and visual design work.
-                </p>
-
-                <div class="card-grid">
-
-                    <article class="card">
-                        <h3>UI/UX Design</h3>
-                        <p>
-                            User interface design, user experience
-                            planning, wireframes and digital product
-                            interface concepts.
-                        </p>
-                    </article>
-
-                    <article class="card">
-                        <h3>Brand Identity</h3>
-                        <p>
-                            Logo design, visual identity systems,
-                            brand guidelines and business branding.
-                        </p>
-                    </article>
-
-                    <article class="card">
-                        <h3>Graphic Design</h3>
-                        <p>
-                            Marketing materials, social media graphics,
-                            promotional designs and print materials.
-                        </p>
-                    </article>
-
+                <div class="portfolio-section" id="technology-projects">
+                    <div class="section-heading portfolio-heading"><div><span class="eyebrow">Building with code</span><h2 class="section-title">Technology projects</h2></div><p class="heading-aside">Personal projects and practical learning in software and web development.</p></div>
+                    <div class="project-grid">
+                        <article class="project-card tech-card" data-category="web">
+                            <div class="tech-card-art quickbite-art" aria-hidden="true"><span class="tech-art-kicker">QUICK / BITE</span><span class="quickbite-mark">qb<span>.</span></span><span class="tech-art-caption">GOOD FOOD, CLOSE BY</span></div>
+                            <div class="tech-card-copy"><div class="project-card-meta"><span>Web Development</span><span class="status-label status-complete">Completed</span></div><h3>QuickBite</h3><p>A food ordering website created during practical software development training, showcasing a responsive front-end experience.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="text-link" href="https://github.com/Akwealth/QuickBite" target="_blank" rel="noopener noreferrer">View GitHub repository <span aria-hidden="true">↗</span></a></div>
+                        </article>
+                        <article class="project-card tech-card" data-category="software">
+                            <div class="tech-card-art clinic-art" aria-hidden="true"><span class="clinic-symbol">+</span><span class="clinic-art-title">Care that<br>keeps moving.</span><span class="clinic-art-caption">SCAPMS / DESKTOP APPLICATION</span></div>
+                            <div class="tech-card-copy"><div class="project-card-meta"><span>Software Engineering</span><span class="status-label status-progress">In development</span></div><h3>Smart Clinic Appointment & Patient Management System <span class="project-acronym">(SCAPMS)</span></h3><p>A desktop application concept for patient records, appointment scheduling, waiting-list management and clinic operations.</p><div class="project-tags"><span>C++</span><span>Qt 6</span><span>CSV storage</span></div></div>
+                        </article>
+                        <article class="project-card tech-card" data-category="web">
+                            <div class="tech-card-art portfolio-art" aria-hidden="true"><span class="portfolio-art-top">AKANIMO ESSIEN / DIGITAL PORTFOLIO</span><div class="portfolio-art-layout"><b>Design<br>meets<br>technology<span>.</span></b><span class="portfolio-art-orb"></span></div><span class="tech-art-caption">PERSONAL PORTFOLIO / SIWES</span></div>
+                            <div class="tech-card-copy"><div class="project-card-meta"><span>Web Development</span><span class="status-label status-progress">In progress</span></div><h3>Personal Portfolio Website</h3><p>A responsive multi-page website that brings together my software learning journey, creative work and professional services.</p><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div></div>
+                        </article>
+                    </div>
                 </div>
 
-                <p class="portfolio-link">
-                    View more creative work on
-                    <a href="https://www.behance.net/Akkwealth"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="text-link">
-                        Behance →
-                    </a>
-                </p>
-
+                <div class="portfolio-section design-portfolio-section" id="design-portfolio">
+                    <div class="section-heading portfolio-heading"><div><span class="eyebrow">A visual work in progress</span><h2 class="section-title">Design portfolio</h2></div><p class="heading-aside">Sample visuals below are original placeholders—not client projects. Replace each image asset when your work is ready.</p></div>
+                    <div class="design-grid">
+                        <article class="design-card project-card" data-category="brand">
+                            <div class="design-image-wrap"><img src="images/brand-identity-placeholder.svg" alt="Placeholder: abstract brand identity system with a sample logo and colour palette" loading="lazy" width="720" height="540"><span class="placeholder-badge">Visual placeholder</span></div>
+                            <div class="design-copy"><span class="design-category">Brand identity & logo design</span><h3>Identity in a system</h3><p>A sample direction for a distinct, flexible visual identity—from mark to colour and type.</p><span class="design-note">Replace with original brand identity work</span></div>
+                        </article>
+                        <article class="design-card project-card" data-category="social">
+                            <div class="design-image-wrap"><img src="images/social-media-placeholder.svg" alt="Placeholder: sample social media campaign layouts with bold type and geometric shapes" loading="lazy" width="720" height="540"><span class="placeholder-badge">Visual placeholder</span></div>
+                            <div class="design-copy"><span class="design-category">Social media & campaign graphics</span><h3>Ideas in the feed</h3><p>A sample set of campaign-ready social layouts designed to make a message easy to notice.</p><span class="design-note">Replace with original social designs</span></div>
+                        </article>
+                        <article class="design-card project-card" data-category="uiux">
+                            <div class="design-image-wrap"><img src="images/uiux-design-placeholder.svg" alt="Placeholder: sample digital product interface screens on a clean grid" loading="lazy" width="720" height="540"><span class="placeholder-badge">Visual placeholder</span></div>
+                            <div class="design-copy"><span class="design-category">UI/UX & website interfaces</span><h3>Make the next step clear</h3><p>A sample interface concept exploring useful hierarchy, navigation and a calm digital experience.</p><span class="design-note">Replace with original UI/UX work</span></div>
+                        </article>
+                        <article class="design-card project-card" data-category="brand">
+                            <div class="design-image-wrap"><img src="images/corporate-branding-placeholder.svg" alt="Placeholder: business stationery and corporate identity system arranged on a desk" loading="lazy" width="720" height="540"><span class="placeholder-badge">Visual placeholder</span></div>
+                            <div class="design-copy"><span class="design-category">Corporate branding & business materials</span><h3>Consistency at every touchpoint</h3><p>A sample stationery system showing how a visual identity could carry across business materials.</p><span class="design-note">Replace with original corporate branding</span></div>
+                        </article>
+                        <article class="design-card project-card" data-category="graphic">
+                            <div class="design-image-wrap"><img src="images/marketing-design-placeholder.svg" alt="Placeholder: editorial marketing poster with a product-style visual and campaign message" loading="lazy" width="720" height="540"><span class="placeholder-badge">Visual placeholder</span></div>
+                            <div class="design-copy"><span class="design-category">Marketing & promotional design</span><h3>A message with momentum</h3><p>A sample promotional composition pairing clear messaging with a confident visual focal point.</p><span class="design-note">Replace with original marketing designs</span></div>
+                        </article>
+                        <article class="design-card project-card" data-category="graphic">
+                            <div class="design-image-wrap"><img src="images/print-advertising-placeholder.svg" alt="Placeholder: layered print and advertising design with a sample event poster and handbill" loading="lazy" width="720" height="540"><span class="placeholder-badge">Visual placeholder</span></div>
+                            <div class="design-copy"><span class="design-category">Print & advertising design</span><h3>Made to be seen</h3><p>A sample print-first layout concept for posters, handbills and other physical placements.</p><span class="design-note">Replace with original print designs</span></div>
+                        </article>
+                    </div>
+                    <p class="portfolio-link">For published work, visit <a href="https://www.behance.net/Akkwealth" target="_blank" rel="noopener noreferrer" class="text-link">Behance <span aria-hidden="true">↗</span></a></p>
+                </div>
             </div>
         </section>
-
+        <section class="services-callout">
+            <div class="container callout-inner"><div><span class="eyebrow">Have a project in mind?</span><h2>Let’s make something<br>useful and memorable.</h2><p>Tell me what you are working on and we can explore the next step.</p></div><a href="about.html#contact" class="btn btn-light">Start a conversation <span aria-hidden="true">↗</span></a></div>
+        </section>
     </main>
-
-    <!-- Footer -->
     <footer class="site-footer">
-        <div class="container">
-            <p>&copy; 2026 Personal Portfolio. All rights reserved.</p>
-        </div>
+        <div class="container footer-main"><a href="index.html" class="logo footer-logo"><span class="logo-name">Akanimo Essien</span><span class="logo-tagline">Design Expert + Tech Enthusiast</span></a><p>Creative thinking. Practical technology. Better digital experiences.</p><a class="footer-contact" href="about.html#contact">Have a project in mind? <span>Let's talk ↗</span></a></div>
+        <div class="container footer-bottom"><span>© 2026 Akanimo Essien</span><a href="https://github.com/Akwealth" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
     </footer>
-
     <script src="js/app.js"></script>
-
 </body>
 </html>
